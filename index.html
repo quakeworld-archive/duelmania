@@ -1,36 +1,28 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<title>DuelMania</title>
+<meta charset="utf-8"><html><head><meta name="viewport" content="width=device-width">
+<title>DuelMania - QuakeWorld multi-region duel tournament (2001-2026)</title>
 <style>
-body { margin: 0; padding: 2em; background: #e5e5e5; color: #444; font: 14px/1.4 Verdana, sans-serif; }
-.page { max-width: 1100px; margin: 0 auto; }
-h1 { font-weight: normal; color: #222; margin-bottom: 0.2em; }
-.subtitle { color: #666; margin: 0; }
-.seasons { display: grid; grid-template-columns: repeat(auto-fill, 294px); gap: 2em; margin: 2em 0; }
-.season { width: 294px; text-align: center; text-decoration: none; color: #666; }
-.season .logo { width: 288px; height: 130px; display: flex; align-items: center; justify-content: center; margin: 0 0 0.5em; background: #000; padding: 2px; border: 1px solid #bbb; border-radius: 4px; }
-.season img { max-width: 288px; max-height: 130px; }
-.season:hover { color: #000; }
-.season:hover .logo { border-color: skyblue; }
-.list { margin: 2em 0; }
-.list .season { display: block; width: auto; text-align: left; margin: 12px 0; }
-.list .name { font-size: 1.3em; font-weight: bold; color: #222; }
-.list .season:hover .name { color: skyblue; }
-.other { margin: 3em 0; }
-.other a { color: #666; }
-</style>
-</head>
-<body>
-<div class="page">
-<h1>DuelMania</h1>
-<p class="subtitle">QuakeWorld multi-region duel tournament (2001-2026)</p>
-<div class="seasons">
-<a class="season" href="duelmania1/"><div class="logo"><img src="duelmania1/gfx/duelmania.jpg" alt="DuelMania 1"></div><div><b>DuelMania 1:</b> Apr-Jul 2001</div></a>
-<a class="season" href="duelmania2/"><div class="logo"><img src="duelmania2/gfx/duelmania.jpg" alt="DuelMania 2"></div><div><b>DuelMania 2:</b> Jun-Jul 2002</div></a>
+:root { color-scheme: dark }
+body { background: #14181d; color: #c9ced6; font: 14px Verdana, sans-serif; margin: 0 auto; max-width: 960px; padding: 32px 16px }
+header { align-items: end; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; margin-bottom: 32px }
+h1, h2 { margin: 0 }
+h1 { color: #fff; font-size: 40px }
+h2 { color: #8f99a6; font-size: 18px; font-weight: normal; margin-top: 8px }
+a { color: skyblue }
+p { line-height: 1.6; margin: 24px 0 0 }
+.cards { display: grid; gap: 24px; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)) }
+.card { background: #1f252d; border-radius: 6px; box-shadow: 0 0 0 0 #1e90ff, 0 4px 12px rgb(0 0 0 / 45%); overflow: hidden; padding-bottom: 12px; text-decoration: none; transition: box-shadow 0.25s }
+.card:hover, .card:focus-visible { box-shadow: 0 0 0 3px #1e90ff, 0 4px 12px rgb(0 0 0 / 45%); outline: none }
+.card img { display: block; height: auto; margin-bottom: 12px; width: 100% }
+.card b, .card span { display: block; padding: 0 12px }
+.card b { color: #fff; font-size: 16px; margin-bottom: 4px }
+.card span { color: #8f99a6; font-size: 12px }
+</style></head>
+<body><header><div><h1>DuelMania</h1>
+<h2>QuakeWorld multi-region duel tournament (2001-2026)</h2>
+<p>DuelMania Reloaded and later (2006-2026): <a href="https://www.duelmania.net/">duelmania.net</a></p></div></header>
+<div class="cards">
+<a class="card" href="duelmania1/"><img src="duelmania1/screenshot.webp" width="800" height="600" alt=""><b>DuelMania 1</b><span>2001-04-23 - 2001-07-19</span></a>
+<a class="card" href="duelmania2/"><img src="duelmania2/screenshot.webp" width="800" height="600" alt=""><b>DuelMania 2</b><span>2002-06-10 - 2002-07-14</span></a>
 </div>
-<p class="other">DuelMania Reloaded and later (2006-2026): <a href="https://www.duelmania.net/">duelmania.net</a></p>
-</div>
-</body>
-</html>
+</body></html>
